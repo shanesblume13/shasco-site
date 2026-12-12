@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Vault Reminders · Shasco</title>
+  <meta name="description" content="What Vault Reminders sends, what Shasco keeps, and how to delete it.">
+  <meta name="theme-color" content="#c6f432">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true">S</span>Shasco</a>
+      <nav class="nav" aria-label="Main"><a href="/vault-reminders/">Vault Reminders</a><a href="/log/">Build log</a><a href="/vault-reminders/support.html">Support</a></nav>
+    </div>
+  </header>
+  <main class="narrow doc">
+    <h1>Vault Reminders Privacy Policy</h1>
+    <p class="lede">Draft. Not yet in effect.</p>
+
+    <p>Vault Reminders is made by Shasco ("we").
+      It has three parts: an Obsidian plugin, a push service, and an iPhone app. This page explains exactly
+      what each part sends, what we keep, and how to delete it.</p>
+
+    <div class="summary">
+      <strong>The short version</strong>
+      <ul>
+        <li>There are no accounts. We never ask for your name, email address, or phone number.</li>
+        <li>Your notes stay in your vault. For each upcoming reminder, the plugin sends only the task's title and its time. Turn on <em>Hide titles</em> and it sends only the time.</li>
+        <li>There are no ads, no analytics, no crash reporting, and no tracking. We don't sell or share your data.</li>
+        <li>Unpair in the plugin and everything we hold for your vault is deleted at once.</li>
+      </ul>
+    </div>
+
+    <h2>What the Obsidian plugin sends</h2>
+    <p>The plugin reads your vault on your device to find open tasks that have a reminder time. It does
+      not upload notes, files, or folder names. For each open task due in the next 60 days (you can change
+      this in settings), up to 500 tasks, it sends:</p>
+    <table>
+      <tr><th>Item</th><th>Example</th><th>Why</th></tr>
+      <tr><td>Task title, up to 200 characters (left out when <em>Hide titles</em> is on)</td><td>Call the marina</td><td>Shown in the notification</td></tr>
+      <tr><td>Reminder date and time</td><td>2026-12-20 14:30</td><td>To send the alert on time</td></tr>
+      <tr><td>A reminder ID: a short code worked out from the note's path and the task title. It can't be turned back into either.</td><td>3f9a1c2e</td><td>To keep track of snoozes and Done</td></tr>
+      <tr><td>Your device's time zone name</td><td>America/New_York</td><td>To show times correctly on your phone</td></tr>
+    </table>
+    <p>When you first connect, the service gives your vault a random ID and a secret key. We store only a
+      one-way hash of that key.</p>
+
+    <h2>What the iPhone app sends</h2>
+    <ul>
+      <li><strong>Pairing code:</strong> the one-time code you type from Obsidian. It works once and expires after 10 minutes.</li>
+      <li><strong>Apple push token:</strong> a random address Apple gives the app so notifications can reach this iPhone. It identifies the app on this device, not you.</li>
+      <li><strong>Device label:</strong> the fixed word "iPhone". The app does not read your phone's name.</li>
+      <li><strong>Your actions:</strong> when you tap Snooze or Done, the app sends that reminder's ID and the snooze length.</li>
+    </ul>
+    <p>The app keeps its pairing details (the service address and its own secret key) in the iOS Keychain,
+      on this device only. It does not read your contacts, location, photos, or other apps.</p>
+
+    <h2>What the push service stores</h2>
+    <ul>
+      <li>Your vault's random ID and the hash of its key.</li>
+      <li>Your upcoming reminders (title or no title, time, ID), with whether each one has fired or been snoozed.</li>
+      <li>Your time zone name.</li>
+      <li>For each paired phone (up to 5): its Apple push token, the label "iPhone", when it was paired, and the hash of its key.</li>
+      <li>The IDs of reminders you marked Done on the phone, until Obsidian picks them up and ticks the tasks off.</li>
+    </ul>
+    <p>Our own service code doesn't log your reminder titles or push tokens. When a notification fails, it
+      logs that reminder's ID and Apple's error code so we can fix problems.</p>
+
+    <h2>Who else handles your data</h2>
+    <ul>
+      <li><strong>Cloudflare</strong> runs the push service. Like any web host, it handles your device's IP address to deliver requests.</li>
+      <li><strong>Apple</strong> delivers each notification through the Apple Push Notification service. Apple receives the notification text (the task title, or "Reminder from your vault" when titles are hidden) and the reminder ID.</li>
+    </ul>
+    <p>We don't share your data with anyone else, and we don't sell it.</p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li>Each sync from Obsidian replaces your list of reminders, so past reminders drop off at the next sync. Fired reminders stay visible on your phone for 12 hours so you can snooze them or mark them done.</li>
+      <li>Pairing codes are deleted when used or after 10 minutes.</li>
+      <li>A phone is removed when you unpair it in the app, or automatically when Apple reports that its push token is no longer valid (for example, after the app is deleted).</li>
+      <li>Everything for your vault is deleted at once when you choose <em>Unpair</em> in the plugin settings.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Hide titles:</strong> in the plugin settings, so only times leave your vault.</li>
+      <li><strong>Delete your data:</strong> use <em>Unpair</em> in the plugin settings. To remove one phone, unpair it in the app.</li>
+      <li><strong>Stop notifications:</strong> turn them off in iPhone Settings, or unpair.</li>
+      <li><strong>Questions or requests:</strong> contact us at <a href="mailto:support@shasco.dev">support@shasco.dev</a>. Because there are no accounts, we may need your vault ID (shown in the plugin settings) to find your data.</li>
+    </ul>
+
+    <h2>The waitlist on this website</h2>
+    <p>If you join the waitlist on shasco.dev, we collect the email address you enter, only to tell you
+      about Vault Reminders and other Shasco apps. Every email has an unsubscribe link, and you can ask us
+      to delete your address at any time. This is separate from the app: the app never asks for your email.</p>
+    <p>The website itself uses no cookies, analytics, or tracking. GitHub Pages, which hosts it, handles
+      your IP address to deliver the pages.</p>
+
+    <h2>Children</h2>
+    <p>Vault Reminders is not directed at children under 13, and we don't knowingly collect data from them.</p>
+
+    <h2>Security</h2>
+    <p>All traffic uses HTTPS. Keys are random and stored only as one-way hashes on the service. No method
+      of sending or storing data is perfectly secure, but we keep what we hold to the minimum the app needs.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change what we collect, we'll update this page and its effective date before the change takes
+      effect. The plugin's source code will be public, so you can check what it sends.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:support@shasco.dev">support@shasco.dev</a></p>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Shasco. Vault Reminders is an independent project and is not affiliated with or endorsed by Obsidian.</span>
+      <nav aria-label="Footer"><a href="/vault-reminders/privacy.html">Privacy</a><a href="/vault-reminders/support.html">Support</a><a href="mailto:support@shasco.dev">support@shasco.dev</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
