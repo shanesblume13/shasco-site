@@ -3,10 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy · Vault Reminders · Shasco</title>
+  <title>Privacy policy · Vault Reminders · Shasco</title>
   <meta name="description" content="What Vault Reminders sends, what Shasco keeps, and how to delete it.">
   <meta name="theme-color" content="#c6f432">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://shasco.dev/vault-reminders/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shasco">
+  <meta property="og:title" content="Privacy policy · Vault Reminders · Shasco">
+  <meta property="og:description" content="What Vault Reminders sends, what Shasco keeps, and how to delete it.">
+  <meta property="og:url" content="https://shasco.dev/vault-reminders/privacy.html">
+  <meta property="og:image" content="https://shasco.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shasco: small apps for people who live in their notes.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -17,7 +32,7 @@
     </div>
   </header>
   <main class="narrow doc">
-    <h1>Vault Reminders Privacy Policy</h1>
+    <h1>Vault Reminders privacy policy</h1>
     <p class="lede">Draft. Not yet in effect.</p>
 
     <p>Vault Reminders is made by Shasco ("we").
@@ -38,13 +53,13 @@
     <p>The plugin reads your vault on your device to find open tasks that have a reminder time. It does
       not upload notes, files, or folder names. For each open task due in the next 60 days (you can change
       this in settings), up to 500 tasks, it sends:</p>
-    <table>
+    <div class="table-scroll"><table>
       <tr><th>Item</th><th>Example</th><th>Why</th></tr>
       <tr><td>Task title, up to 200 characters (left out when <em>Hide titles</em> is on)</td><td>Call the marina</td><td>Shown in the notification</td></tr>
       <tr><td>Reminder date and time</td><td>2026-12-20 14:30</td><td>To send the alert on time</td></tr>
       <tr><td>A reminder ID: a short code worked out from the note's path and the task title. It can't be turned back into either.</td><td>3f9a1c2e</td><td>To keep track of snoozes and Done</td></tr>
       <tr><td>Your device's time zone name</td><td>America/New_York</td><td>To show times correctly on your phone</td></tr>
-    </table>
+    </table></div>
     <p>When you first connect, the service gives your vault a random ID and a secret key. We store only a
       one-way hash of that key.</p>
 
