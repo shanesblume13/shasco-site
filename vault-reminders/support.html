@@ -32,7 +32,7 @@
   </header>
   <main class="narrow doc">
     <h1>Vault Reminders support</h1>
-    <p class="lede">Help with setup, notifications, and your subscription.</p>
+    <p class="lede">Help with setup and notifications.</p>
 
     <div class="summary">
       <strong>Need a hand?</strong> Email <a href="mailto:support@shasco.dev">support@shasco.dev</a>. Include your iPhone and
@@ -40,6 +40,7 @@
     </div>
 
     <h2>Getting started</h2>
+    <p>The beta isn't open yet. These steps apply once it opens.</p>
     <ol>
       <li>In Obsidian, install the <strong>Vault Reminders</strong> plugin from Community plugins and turn it on.</li>
       <li>Install the Vault Reminders app on your iPhone and allow notifications when asked.</li>
@@ -57,14 +58,15 @@
       <tr><td>Tasks plugin alarm</td><td><code>- [ ] Renew license ⏰ 2027-03-01 08:15</code></td></tr>
       <tr><td>Tasks due date (optional)</td><td><code>- [ ] Pay the tax 📅 2026-12-15</code> uses your default time</td></tr>
     </table></div>
+    <p>A Tasks priority mark sets how the alert arrives. Tasks marked ⏫ or 🔺 can break through a Focus. Tasks marked 🔽 or ⏬ arrive silently. Other tasks arrive as normal notifications.</p>
 
     <h2>Common questions</h2>
 
     <h3>My reminder didn't arrive</h3>
     <ul>
       <li>Open Obsidian once after adding the task, so the plugin can sync it. It also syncs every 10 minutes while Obsidian is open.</li>
-      <li>In iPhone Settings, check that notifications are on for Vault Reminders, and allow Time Sensitive notifications so they can come through a Focus.</li>
-      <li>Check that the task is still open and its time is within the next 60 days (you can change this in the plugin settings).</li>
+      <li>In iPhone Settings, check that notifications are on for Vault Reminders, and allow Time Sensitive notifications. Only tasks marked ⏫ or 🔺 come through a Focus, and tasks marked 🔽 or ⏬ arrive silently.</li>
+      <li>Check that the task is still open and its time is within the next 60 days.</li>
       <li>Alerts more than 6 hours late, for example after the phone was off, are skipped rather than sent late.</li>
     </ul>
 
@@ -74,7 +76,7 @@
 
     <h3>Can I keep task titles private?</h3>
     <p>Yes. Turn on <strong>Hide titles</strong> in the plugin settings. Notifications then say "Reminder
-      from your vault" and only the time leaves your vault. See the <a href="/vault-reminders/privacy.html">privacy policy</a>.</p>
+      from your vault" and task titles stay in your vault. See the <a href="/vault-reminders/privacy.html">privacy policy</a>.</p>
 
     <h3>Can I use more than one iPhone?</h3>
     <p>Yes, up to 5 phones per vault. Pair each one with a new code.</p>
@@ -82,9 +84,6 @@
     <h3>How do I unpair or delete my data?</h3>
     <p>To remove one phone, unpair it in the app. To delete everything for your vault, choose
       <strong>Unpair</strong> in the plugin settings.</p>
-
-    <h3>Subscription and billing</h3>
-    <p>Pricing details are coming soon.</p>
 
     <h2>Contact</h2>
     <p><a href="mailto:support@shasco.dev">support@shasco.dev</a></p>

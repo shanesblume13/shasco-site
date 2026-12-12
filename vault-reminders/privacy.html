@@ -43,7 +43,7 @@
       <strong>The short version</strong>
       <ul>
         <li>There are no accounts. We never ask for your name, email address, or phone number.</li>
-        <li>Your notes stay in your vault. For each upcoming reminder, the plugin sends only the task's title and its time. Turn on <em>Hide titles</em> and it sends only the time.</li>
+        <li>Your notes stay in your vault. For each upcoming reminder, the plugin sends only its title, time, short ID, and priority, plus your time zone. Turn on <em>Hide titles</em> and it leaves out the titles.</li>
         <li>There are no ads, no analytics, no crash reporting, and no tracking. We don't sell or share your data.</li>
         <li>Unpair in the plugin and everything we hold for your vault is deleted at once.</li>
       </ul>
@@ -51,14 +51,15 @@
 
     <h2>What the Obsidian plugin sends</h2>
     <p>The plugin reads your vault on your device to find open tasks that have a reminder time. It does
-      not upload notes, files, or folder names. For each open task due in the next 60 days (you can change
-      this in settings), up to 500 tasks, it sends:</p>
+      not upload notes, files, or folder names. For each open task due in the next 60 days, up to 500
+      tasks, it sends:</p>
     <div class="table-scroll"><table>
       <tr><th>Item</th><th>Example</th><th>Why</th></tr>
       <tr><td>Task title, up to 200 characters (left out when <em>Hide titles</em> is on)</td><td>Call the marina</td><td>Shown in the notification</td></tr>
       <tr><td>Reminder date and time</td><td>2026-12-20 14:30</td><td>To send the alert on time</td></tr>
-      <tr><td>A reminder ID: a short code worked out from the note's path and the task title. It can't be turned back into either.</td><td>3f9a1c2e</td><td>To keep track of snoozes and Done</td></tr>
+      <tr><td>A reminder ID: a short code worked out from the note's path and the task title. It doesn't contain either.</td><td>3f9a1c2e</td><td>To keep track of snoozes and Done</td></tr>
       <tr><td>Your device's time zone name</td><td>America/New_York</td><td>To show times correctly on your phone</td></tr>
+      <tr><td>Priority: high or low, only when the task has a Tasks priority mark</td><td>high</td><td>To decide whether the alert can break through a Focus or arrives silently</td></tr>
     </table></div>
     <p>When you first connect, the service gives your vault a random ID and a secret key. We store only a
       one-way hash of that key.</p>
@@ -76,7 +77,7 @@
     <h2>What the push service stores</h2>
     <ul>
       <li>Your vault's random ID and the hash of its key.</li>
-      <li>Your upcoming reminders (title or no title, time, ID), with whether each one has fired or been snoozed.</li>
+      <li>Your upcoming reminders (title or no title, time, ID, priority), with whether each one has fired or been snoozed.</li>
       <li>Your time zone name.</li>
       <li>For each paired phone (up to 5): its Apple push token, the label "iPhone", when it was paired, and the hash of its key.</li>
       <li>The IDs of reminders you marked Done on the phone, until Obsidian picks them up and ticks the tasks off.</li>
@@ -93,7 +94,7 @@
 
     <h2>How long we keep it</h2>
     <ul>
-      <li>Each sync from Obsidian replaces your list of reminders, so past reminders drop off at the next sync. Fired reminders stay visible on your phone for 12 hours so you can snooze them or mark them done.</li>
+      <li>Each sync from Obsidian replaces your list of reminders, so past reminders drop off at the next sync. If Obsidian stops syncing, the last list stays until you unpair. Fired reminders stay visible on your phone for 12 hours so you can snooze them or mark them done.</li>
       <li>Pairing codes are deleted when used or after 10 minutes.</li>
       <li>A phone is removed when you unpair it in the app, or automatically when Apple reports that its push token is no longer valid (for example, after the app is deleted).</li>
       <li>Everything for your vault is deleted at once when you choose <em>Unpair</em> in the plugin settings.</li>
@@ -101,10 +102,10 @@
 
     <h2>Your choices</h2>
     <ul>
-      <li><strong>Hide titles:</strong> in the plugin settings, so only times leave your vault.</li>
+      <li><strong>Hide titles:</strong> in the plugin settings, so task titles stay in your vault.</li>
       <li><strong>Delete your data:</strong> use <em>Unpair</em> in the plugin settings. To remove one phone, unpair it in the app.</li>
       <li><strong>Stop notifications:</strong> turn them off in iPhone Settings, or unpair.</li>
-      <li><strong>Questions or requests:</strong> contact us at <a href="mailto:support@shasco.dev">support@shasco.dev</a>. Because there are no accounts, we may need your vault ID (shown in the plugin settings) to find your data.</li>
+      <li><strong>Questions or requests:</strong> contact us at <a href="mailto:support@shasco.dev">support@shasco.dev</a>. Because there are no accounts, we can't find your data by your name or email address. To delete it, use <em>Unpair</em> in the plugin settings.</li>
     </ul>
 
     <h2>The waitlist on this website</h2>
@@ -123,7 +124,7 @@
 
     <h2>Changes to this policy</h2>
     <p>If we change what we collect, we'll update this page and its effective date before the change takes
-      effect. The plugin's source code will be public, so you can check what it sends.</p>
+      effect.</p>
 
     <h2>Contact</h2>
     <p><a href="mailto:support@shasco.dev">support@shasco.dev</a></p>
