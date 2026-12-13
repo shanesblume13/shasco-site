@@ -99,10 +99,12 @@ h3 { font-size: 21px; font-weight: 700; margin: 28px 0 8px; }
 .waitlist-box p { margin: 0; }
 .waitlist-box .fine { color: #08233a; }
 .waitlist-box .fine a { color: var(--volt-ink); }
-form.waitlist { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 10px; }
-form.waitlist input[type=email] { flex: 1 1 240px; min-width: 0; font: inherit; padding: 14px 16px; border-radius: 999px; border: 2px solid var(--volt-ink); background: #fff; color: #0b0d0c; }
+form.waitlist { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 18px 0 10px; color-scheme: light; }
+form.waitlist input[type=email] { flex: 1 1 100%; min-width: 0; font: inherit; padding: 14px 16px; border-radius: 999px; border: 2px solid var(--volt-ink); background: #fff; color: #0b0d0c; }
 form.waitlist button { font: 700 16px/1 var(--body); padding: 14px 22px; border-radius: 999px; border: 2px solid var(--volt-ink); background: var(--volt-ink); color: var(--volt); cursor: pointer; }
 form.waitlist button:hover { background: transparent; color: var(--volt-ink); }
+form.waitlist .wl-check { flex: 1 1 220px; display: flex; align-items: center; gap: 10px; min-height: 24px; cursor: pointer; }
+form.waitlist .wl-check input { width: 20px; height: 20px; margin: 0; accent-color: var(--volt-ink); }
 .fine { font-size: 14px; color: var(--muted); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 

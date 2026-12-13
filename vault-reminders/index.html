@@ -110,7 +110,13 @@
 <section class="waitlist-box" id="waitlist" aria-labelledby="wl-h">
   <h2 id="wl-h">Be first on the beta</h2>
   <p>Join the waitlist and I'll email you when TestFlight opens.</p>
-  <p class="fine"><strong>Coming soon.</strong></p>
+  <form class="waitlist" action="https://app.kit.com/forms/10324980/subscriptions" method="post">
+    <label class="sr-only" for="wl-email">Email address</label>
+    <input id="wl-email" type="email" name="email_address" autocomplete="email" placeholder="you@example.com" required>
+    <label class="wl-check"><input type="checkbox" name="tags[]" value="27300410"> I'd use an Android version</label>
+    <button type="submit">Join the waitlist</button>
+  </form>
+  <p class="fine">Kit stores your email address, and every email has an unsubscribe link. See the <a href="/vault-reminders/privacy.html#waitlist">privacy policy</a>.</p>
 </section>
     </div>
   </main>
