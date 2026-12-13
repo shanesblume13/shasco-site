@@ -143,12 +143,11 @@ form.waitlist .wl-check input { width: 20px; height: 20px; margin: 0; accent-col
 .notif .icon { width: 34px; height: 34px; border-radius: 8px; display: block; }  /* vault-reminders app/ios/AppIcon.svg */
 .notif b { display: flex; justify-content: space-between; font-size: 10px; color: #98989f; font-weight: 600; letter-spacing: 0.3px; }
 .notif b span:last-child { letter-spacing: 0; text-transform: none; }
-.notif strong { display: block; font-size: 13px; color: #fff; }
-.notif div > span { display: block; font-size: 13px; color: #e3e3e8; }
+.notif div > span { display: block; margin-top: 1px; font-size: 13px; font-weight: 600; color: #fff; }
 /* Lock screen with a pressed notification */
 .screen.lock { background: radial-gradient(120% 70% at 30% 0%, #1b2a4a 0%, #0b0d14 55%, #000 100%); }
 .screen.lock .notif.open { top: 150px; }
-.actions { position: absolute; top: 236px; left: 10px; right: 70px; margin: 0; padding: 0; list-style: none; background: rgba(44,44,46,0.94); border-radius: 14px; overflow: hidden; z-index: 3; }
+.actions { position: absolute; top: 222px; left: 10px; right: 70px; margin: 0; padding: 0; list-style: none; background: rgba(44,44,46,0.94); border-radius: 14px; overflow: hidden; z-index: 3; }
 .actions li { padding: 10px 14px; font-size: 13px; border-top: 1px solid #48484a; }
 .actions li:first-child { border-top: 0; }
 /* Pro sheet */
