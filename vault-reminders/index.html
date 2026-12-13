@@ -34,6 +34,10 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
+          <picture class="app-icon">
+            <source srcset="/vault-reminders/app-icon.svg" media="(prefers-color-scheme: dark)">
+            <img src="/vault-reminders/app-icon-white.svg" alt="Vault Reminders app icon" width="72" height="72">
+          </picture>
           <div class="kicker"><span class="dot"></span>In development · iPhone</div>
           <h1>Your Obsidian reminders, <span class="hl">on time.</span></h1>
           <p class="lede">Vault Reminders sends real iPhone notifications for the task reminders in your vault, even when Obsidian is closed.</p>
@@ -47,36 +51,24 @@
   <div class="phone" aria-hidden="true">
     <div class="screen">
       <div class="island"></div>
-      <div class="status"><span>9:41</span><span>●●● ▮</span></div>
-      <div class="notif" role="img" aria-label="Sample notification: Call the marina">
-        <svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true">
-          <g transform="translate(0 40)" stroke="#1ea7ff" stroke-width="10" stroke-linejoin="round">
-            <polygon points="512,188 546,222 512,256 478,222" fill="#2a312c"/>
-            <polygon points="512,256 400,300 340,420 512,380" fill="#2a312c"/>
-            <polygon points="512,256 624,300 684,420 512,380" fill="#141816"/>
-            <polygon points="340,420 512,380 470,560 320,560" fill="#1c211e"/>
-            <polygon points="684,420 512,380 554,560 704,560" fill="#0b0d0c"/>
-            <polygon points="512,380 470,560 554,560" fill="#2a312c"/>
-            <polygon points="320,560 470,560 512,662 258,662" fill="#141816"/>
-            <polygon points="704,560 554,560 512,662 766,662" fill="#1c211e"/>
-            <polygon points="470,560 554,560 512,662" fill="#0b0d0c"/>
-            <polygon points="444,700 580,700 512,782" fill="#2a312c"/>
-          </g>
-        </svg>
-        <div><b><span>VAULT REMINDERS</span><span>now</span></b><span>Call the marina</span></div>
-      </div>
+      <div class="status"><span>8:50</span><span>●●● ▮</span></div>
+      <div class="app-bar"><span class="more">•••</span></div>
       <div class="app-title">Upcoming</div>
-      <div class="app-sub">Today</div>
+      <div class="plan"><span>Free plan: 3 alerts a day.</span><span class="link">Get Pro</span></div>
+      <div class="sec">Needs you</div>
       <div class="rlist">
-        <div class="ritem fired"><i></i><div><div class="t">Call the marina</div><div class="w">2:30 PM</div></div><span class="pill">Now</span></div>
-        <div class="ritem"><i></i><div><div class="t">Water the tomatoes</div><div class="w">5:00 PM</div></div><span></span></div>
+        <div class="ritem fired"><i></i><div><div class="t"><em class="urgent"></em>Call the vet about Juno's refill</div><div class="w">Today 8:50 AM</div></div><span class="pill">Now</span></div>
       </div>
-      <div class="app-sub" style="padding-top:14px">Tomorrow</div>
+      <div class="sec">Upcoming</div>
       <div class="rlist">
-        <div class="ritem"><i></i><div><div class="t">Renew fishing license</div><div class="w">8:15 AM</div></div><span></span></div>
-        <div class="ritem"><i></i><div><div class="t">Call Mom</div><div class="w">6:00 PM</div></div><span></span></div>
+        <div class="ritem"><i></i><div><div class="t">Move laundry to the dryer</div><div class="w">Today 11:30 AM</div></div></div>
+        <div class="ritem"><i></i><div><div class="t">Pay the water bill</div><div class="w">Tomorrow 9:00 AM</div></div></div>
+        <div class="ritem"><i></i><div><div class="t">Send Dana the trip budget</div><div class="w">Tue, Dec 15 2:00 PM</div></div></div>
       </div>
-      <div class="sample-tag">Sample screen</div>
+      <div class="sec toggle">Done<span class="chev up"></span></div>
+      <div class="rlist">
+        <div class="ritem done"><i></i><div class="t">Book the oil change</div></div>
+      </div>
     </div>
   </div>
   <figcaption class="caption">Sample screen with made-up reminders. The real app is in development.</figcaption>
@@ -94,6 +86,73 @@
           <div class="card"><span class="num">2</span><h3>The plugin syncs times</h3><p>The plugin sends each reminder's title and time. It never uploads your note files.</p></div>
           <div class="card"><span class="num">3</span><h3>Your iPhone alerts you on time</h3><p>A small service sends the alert at the right moment. Snooze it or tap Done right from the notification.</p></div>
         </div>
+      </div>
+    </section>
+
+
+    <section class="wrap" aria-labelledby="look-h">
+      <h2 id="look-h">A look at the app</h2>
+      <div class="gallery">
+        <figure class="phone-stage">
+          <div class="phone" aria-hidden="true">
+            <div class="screen lock">
+              <div class="island"></div>
+              <div class="status"><span>8:50</span><span>●●● ▮</span></div>
+              <div class="notif open">
+                <img class="icon" src="/vault-reminders/app-icon.svg" alt="">
+                <div><b><span>TIME SENSITIVE</span><span>now</span></b><strong>Vault Reminders</strong><span>Call the vet about Juno's refill</span></div>
+              </div>
+              <ul class="actions">
+                <li>Done</li>
+                <li>Snooze 10 min</li>
+                <li>Snooze 1 hour</li>
+                <li>Snooze until tomorrow</li>
+                <li>Pick a time…</li>
+              </ul>
+            </div>
+          </div>
+          <figcaption class="caption">Press and hold a notification to tick it off or snooze it.</figcaption>
+        </figure>
+        <figure class="phone-stage">
+          <div class="phone" aria-hidden="true">
+            <div class="screen">
+              <div class="island"></div>
+              <div class="status"><span>9:12</span><span>●●● ▮</span></div>
+              <div class="app-bar"><span class="more">•••</span></div>
+              <div class="app-title">Upcoming</div>
+              <div class="plan"><span>Free plan: 3 alerts a day.</span><span class="link">Get Pro</span></div>
+              <div class="sec">Upcoming</div>
+              <div class="rlist">
+                <div class="ritem"><i></i><div><div class="t">Move laundry to the dryer</div><div class="w">Today 11:30 AM</div></div></div>
+                <div class="ritem"><i></i><div><div class="t">Pay the water bill</div><div class="w">Tomorrow 9:00 AM</div></div></div>
+              </div>
+              <div class="scrim"></div>
+              <div class="sheet">
+                <div class="grab"></div>
+                <div class="sheet-title">Vault Reminders Pro</div>
+                <p>Get every alert from your vault. The free plan sends 3 alerts a day.</p>
+                <div class="product"><div><div class="t">Pro Yearly</div><div class="w">$9.99 a year. Renews each year until you cancel.</div></div><span class="price">$9.99</span></div>
+                <div class="product"><div><div class="t">Pro Lifetime</div><div class="w">$24.99 once. Yours to keep.</div></div><span class="price">$24.99</span></div>
+                <div class="sheet-links"><span>Restore purchases</span></div>
+                <div class="sheet-links"><span>Terms of Use</span><span>Privacy policy</span></div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="caption">Pro: $9.99 a year or $24.99 once.</figcaption>
+        </figure>
+        <figure class="phone-stage">
+          <div class="phone" aria-hidden="true">
+            <div class="screen">
+              <div class="island"></div>
+              <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+              <div class="app-bar"><span class="more">•••</span></div>
+              <div class="app-title">Upcoming</div>
+              <div class="plan"><span>Free plan: 3 alerts a day.</span><span class="link">Get Pro</span></div>
+              <p class="empty">Nothing coming up. Add a time to a task in Obsidian, like (@2026-12-20 09:00), and it shows here.</p>
+            </div>
+          </div>
+          <figcaption class="caption">Before any task has a time.</figcaption>
+        </figure>
       </div>
     </section>
 
