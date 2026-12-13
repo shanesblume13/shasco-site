@@ -70,6 +70,7 @@
       <li><strong>Apple push token:</strong> a random address Apple gives the app so notifications can reach this iPhone. It identifies the app on this device, not you.</li>
       <li><strong>Device label:</strong> the fixed word "iPhone". The app does not read your phone's name.</li>
       <li><strong>Your actions:</strong> when you tap Snooze or Done, the app sends that reminder's ID and the snooze length.</li>
+      <li><strong>Purchase ID:</strong> when you buy or restore Pro, the app sends Apple's ID for that purchase. The service checks it with Apple to turn on Pro for your vault.</li>
     </ul>
     <p>The app keeps its pairing details (the service address and its own secret key) in the iOS Keychain,
       on this device only. It does not read your contacts, location, photos, or other apps.</p>
@@ -80,6 +81,7 @@
       <li>Your upcoming reminders (title or no title, time, ID, priority), with whether each one has fired or been snoozed.</li>
       <li>Your time zone name.</li>
       <li>For each paired phone (up to 5): its Apple push token, the label "iPhone", when it was paired, and the hash of its key.</li>
+      <li>If your vault has Pro: the plan and Apple's original purchase ID. We also keep whether it was a real or test purchase, when a yearly plan ends, and when we last checked it with Apple.</li>
       <li>The IDs of reminders you marked Done on the phone, until Obsidian picks them up and ticks the tasks off.</li>
     </ul>
     <p>Our own service code doesn't log your reminder titles or push tokens. When a notification fails, it
@@ -89,6 +91,7 @@
     <ul>
       <li><strong>Cloudflare</strong> runs the push service. Like any web host, it handles your device's IP address to deliver requests.</li>
       <li><strong>Apple</strong> delivers each notification through the Apple Push Notification service. Apple receives the notification text (the task title, or "Reminder from your vault" when titles are hidden) and the reminder ID.</li>
+      <li><strong>Apple</strong> also handles Pro payments through the App Store. We never see your payment details. The service asks Apple only whether a purchase is valid and when it ends. After a yearly plan ends, it asks again at most once a day to find a renewal.</li>
     </ul>
     <p>We don't share your data with anyone else, and we don't sell it.</p>
 
