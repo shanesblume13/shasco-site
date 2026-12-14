@@ -41,7 +41,8 @@
 
     <h2>It worked on my phone</h2>
     <p>Before inviting testers, I asked Claude for one more thing. Find what would stop a launch.</p>
-    <p>It found a bug I couldn't have hit. The server sent every alert through Apple's sandbox, the path meant for development builds. My phone ran a development build, so every alert reached me. Every tester would have gotten an app that unpaired itself with no message.</p>
+    <p>It found a bug I couldn't have hit. Apple runs two push services: a sandbox for development builds, and production for TestFlight and the App Store. A phone's push token only works with the service its build was made for. My server sent everything to the sandbox. My phone ran a development build, so every alert reached me.</p>
+    <p>A tester's TestFlight build would have handed my server a production token. The sandbox rejects those as a bad device token. My server read that as a dead phone and deleted it, and the app unpaired with no message. Every tester would have been cut off at their first alert, with no idea why. The fix was to store which push service each phone uses.</p>
     <p>The code did exactly what I asked. I'd only asked whether it worked for me.</p>
     <p>"Does it work?" checks the world you're standing in. When the code comes fast, ask a wider question: who is this broken for?</p>
 
@@ -55,8 +56,9 @@
     <p>Most of my time now goes to deciding what to build and checking it against the real thing.</p>
     <p>I ask different questions too. Before "does it work?", I ask where it breaks and who it's broken for.</p>
     <p>If you're building with AI, let it be fast. You be right.</p>
+    <p>Where has the speed bitten you? I'd like to hear it. <a href="https://www.linkedin.com/in/shane-blume-a2092a229/" rel="me">Find me on LinkedIn</a>.</p>
 
-    <p class="fine"><a href="/vault-reminders/">Vault Reminders</a> is in development. <a href="/vault-reminders/#waitlist">Join the waitlist</a> to hear when the beta opens.</p>
+    <p class="fine"><a href="/vault-reminders/">Vault Reminders</a> is in App Review. <a href="/vault-reminders/#waitlist">Join the waitlist</a> to hear when it's on the App Store.</p>
   </main>
   <footer class="site-foot">
     <div class="wrap">
