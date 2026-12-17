@@ -32,7 +32,7 @@
   </header>
   <main class="narrow doc">
     <h1>Vault Reminders privacy policy</h1>
-    <p class="lede">Effective December 13, 2026</p>
+    <p class="lede">Effective December 17, 2026</p>
 
     <p>Vault Reminders is made by Shane Blume, operating as Shasco ("we").
       It has three parts: an Obsidian plugin, a push service, and an iPhone app. This page explains exactly
@@ -75,6 +75,7 @@
       <li><strong>Apple push token:</strong> a random address Apple gives the app so notifications can reach this iPhone. It identifies the app on this device, not you.</li>
       <li><strong>Device label:</strong> the fixed word "iPhone". The app does not read your phone's name.</li>
       <li><strong>Your actions:</strong> when you tap Snooze, Skip, or Done, the app sends that reminder's ID, and for a snooze, its length in minutes, "until tomorrow", or the time you picked.</li>
+      <li><strong>Repeat alerts:</strong> when you pick a choice under <em>Repeat alerts</em> in the app's menu, the app sends it: every 5, 10, 15, 30, or 60 minutes, or off. Only a vault with Pro can turn repeats on.</li>
       <li><strong>Purchase ID:</strong> when you buy or restore Pro, the app sends Apple's ID for that purchase. The service checks it with Apple to turn on Pro for your vault.</li>
     </ul>
     <p>The app keeps its pairing details (the service address and its own secret key) in the iOS Keychain,
@@ -83,8 +84,9 @@
     <h2>What the push service stores</h2>
     <ul>
       <li>Your vault's random ID and the hash of its key.</li>
-      <li>Your reminders (title or no title, time, ID, priority, the ID of the task's first alarm, and the note path if you turned on note links), with whether each one has fired, been snoozed, or been skipped. Also your vault's name, if you turned on note links.</li>
+      <li>Your reminders (title or no title, time, ID, priority, the ID of the task's first alarm, and the note path if you turned on note links), with whether each one has fired, been snoozed, or been skipped, and when the service last tried to send its alert. Also your vault's name, if you turned on note links.</li>
       <li>Your time zone name.</li>
+      <li>How often to repeat alerts, if you turned repeats on. It stays until you turn repeats off, even after Pro ends.</li>
       <li>For each paired phone (up to 5): its Apple push token, the label "iPhone", when it was paired, and the hash of its key.</li>
       <li>If your vault has Pro: the plan and Apple's original purchase ID. We also keep whether it was a real or test purchase, when a yearly plan ends, and when we last checked it with Apple.</li>
       <li>The IDs of reminders you marked Done on the phone, until Obsidian picks them up and ticks the tasks off.</li>
