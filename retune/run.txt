@@ -1,0 +1,35 @@
+weights {"fingers":0.28,"highFret":0.2,"span":0,"muted":0,"bassFifth":0.26,"bassOther":0.28,"noThird":0.38,"noFifth":0.48,"openExtras":0.44,"frettedExtras":3.1,"innerMute":3.1,"thin":0.08,"mutedHigh":3.1}
+Angel (tuned on): top3 7/14, top1 5, ranks [1,28,6,226,21,33,10,1,2,1,624,1,1,3]
+Standard (guard, needs 12): top3 14/18, top1 7, ranks [2,5,2,1,2,1,3,2,1,1,3,3,14,1,11,4,1,1]
+  G       book 0-0-0-0-0-0   rank 1  engine top: 0-0-0-0-0-0  x-x-0-0-4-0  x-x-0-4-0-0
+  C       book 5-0-2-0-0-0   rank 28  engine top: x-0-0-0-0-0  x-0-2-0-0-2  0-0-0-0-0-0
+  D       book x-2-0-2-0-0   rank 6  engine top: x-x-0-0-0-0  x-x-0-0-2-0  x-x-0-2-0-0
+  Em      book 4-2-2-0-0-0   rank 226  engine top: x-x-2-0-0-2  x-x-2-0-0-0  x-x-2-0-4-2
+  Am      book 2-0-2-2-0-0   rank 21  engine top: 2-0-2-0-0-2  x-0-2-2-2-2  2-0-0-0-0-2
+  F       book x-x-3-2-0-0   rank 33  engine top: x-0-3-2-2-3  x-x-3-2-5-3  x-x-3-5-2-3
+  G7      book x-x-3-4-0-0   rank 10  engine top: 0-5-0-0-4-0  0-5-0-4-0-0  x-x-0-0-4-3
+  Bb      book x-x-3-3-3-0   rank 1  engine top: x-x-3-3-3-0  x-x-0-3-3-3  x-x-3-0-3-0
+  A7sus4  book x-x-2-2-0-0   rank 2  engine top: x-x-2-0-2-0  x-x-2-2-0-0  x-x-0-0-2-2
+  Dm      book x-x-0-2-2-3   rank 1  engine top: x-x-0-2-2-3  x-x-0-0-2-3  x-x-0-2-0-3
+  E       book 1-x-2-4-4-x   rank 624  engine top: x-x-2-1-4-2  x-x-2-4-1-2  x-x-2-1-1-2
+  Bm      book x-x-4-4-4-0   rank 1  engine top: x-x-4-4-4-0  x-x-0-4-4-4  x-x-4-0-4-0
+  F#m     book x-x-4-2-2-4   rank 1  engine top: x-x-4-2-2-4  x-x-4-6-6-7  x-x-4-0-2-4
+  C/B     book 4-0-2-0-0-0   rank 3  engine top: 4-0-2-0-0-2  4-0-0-0-0-2  4-0-2-0-0-0
+  STD C      want x-3-2-0-1-0   rank 2  engine top: x-x-2-0-1-0  x-3-2-0-1-0  x-3-0-0-1-0
+  STD G      want 3-2-0-0-0-3   rank 5  engine top: x-x-0-0-0-0  x-x-0-0-0-3  x-2-0-0-0-0
+  STD D      want x-x-0-2-3-2   rank 2  engine top: x-x-0-2-0-2  x-x-0-2-3-2  x-0-0-2-0-2
+  STD A      want x-0-2-2-2-0   rank 1  engine top: x-0-2-2-2-0  x-0-0-2-2-0  x-0-2-0-2-0
+  STD E      want 0-2-2-1-0-0   rank 2  engine top: x-x-2-1-0-0  0-2-2-1-0-0  0-0-0-1-0-0
+  STD Am     want x-0-2-2-1-0   rank 1  engine top: x-0-2-2-1-0  x-0-0-0-1-0  x-0-0-2-1-0
+  STD Em     want 0-2-2-0-0-0   rank 3  engine top: x-x-2-0-0-0  0-0-0-0-0-0  0-2-2-0-0-0
+  STD Dm     want x-x-0-2-3-1   rank 2  engine top: x-x-0-2-0-1  x-x-0-2-3-1  x-0-0-0-0-1
+  STD A7     want x-0-2-0-2-0   rank 1  engine top: x-0-2-0-2-0  x-0-0-0-2-0  0-0-2-0-2-0
+  STD D7     want x-x-0-2-1-2   rank 1  engine top: x-x-0-2-1-2  x-0-0-2-1-2  x-0-0-0-1-2
+  STD E7     want 0-2-0-1-0-0   rank 3  engine top: x-x-0-1-0-0  0-0-0-1-0-0  0-2-0-1-0-0
+  STD G7     want 3-2-0-0-0-1   rank 3  engine top: x-x-0-0-0-1  x-2-0-0-0-1  3-2-0-0-0-1
+  STD C7     want x-3-2-3-1-0   rank 14  engine top: x-1-0-0-1-0  0-1-0-0-1-0  x-1-2-0-1-0
+  STD B7     want x-2-1-2-0-2   rank 1  engine top: x-2-1-2-0-2  x-x-1-2-0-2  x-0-1-2-0-2
+  STD Asus4  want x-0-2-2-3-0   rank 11  engine top: x-0-0-0-0-0  x-0-0-2-0-0  0-0-0-0-0-0
+  STD Dsus4  want x-x-0-2-3-3   rank 4  engine top: x-0-0-0-0-0  x-x-0-0-0-0  x-0-0-0-3-3
+  STD Cmaj7  want x-3-2-0-0-0   rank 1  engine top: x-3-2-0-0-0  x-3-0-0-0-0  x-3-2-0-0-3
+  STD Fmaj7  want x-x-3-2-1-0   rank 1  engine top: x-x-3-2-1-0  1-0-2-2-1-0  1-0-0-0-1-0
